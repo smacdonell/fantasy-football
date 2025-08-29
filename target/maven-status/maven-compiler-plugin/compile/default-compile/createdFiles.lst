@@ -1,0 +1,4 @@
+com\squart\fantasydraft\DraftDataProcessor.class
+com\squart\fantasydraft\csv\CsvValue.class
+com\squart\fantasydraft\csv\CsvIgnore.class
+com\squart\fantasydraft\csv\CsvSerializer.class
